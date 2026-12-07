@@ -1,5 +1,7 @@
 # EthicalInvest
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24955543.svg)](https://doi.org/10.5281/zenodo.24955543)
+
 Values-based stock screening for individual investors. For each of 16 categories (fossil fuels, tobacco, weapons, private prisons, ICE contracts, renewable energy, fair labor, political donations and more), you choose **Avoid**, **Neutral** or **Prefer** and set how much it matters. EthicalInvest then scores about 200 US stocks and ETFs on two separate axes, so financial health and fit with your values are never blended into one opaque number.
 
 **Live app:** https://ethicalinvest.netlify.app/
@@ -63,3 +65,5 @@ EthicalInvest is an educational screening tool, not financial advice. Scores ref
 ## Author and license
 
 Ryan J. Gautreaux ([ORCID 0000-0002-2804-4668](https://orcid.org/0000-0002-2804-4668)). Released under the MIT License.
+
+To cite: Gautreaux, R. J. (2026). *EthicalInvest: Values-based stock screening application* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24955543

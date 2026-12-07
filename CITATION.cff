@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "EthicalInvest: Values-based stock screening application"
+type: software
+authors:
+  - family-names: Gautreaux
+    given-names: Ryan J.
+    orcid: "https://orcid.org/0000-0002-2804-4668"
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+url: "https://ethicalinvest.netlify.app/"
+repository-code: "https://github.com/RyanGautreaux/ethical-invest"
+keywords:
+  - ethical investing
+  - ESG
+  - stock screening
+  - React
+  - TypeScript
